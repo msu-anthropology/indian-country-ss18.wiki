@@ -8,4 +8,4 @@ Click the "Push origin" button in the top-right and wait for the progress bar to
 
 ![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/change-branch-browser.png)
 
-After this, return to the repo in your internet browser (at [github.com]((http://github.com)). If you have left your branch settings alone this entire time, you should notice that the file you've been changing will have more recent change times, as highlighted here. If you don't notice this, first check to see if you are looking at the proper branch. Change the displayed branch by clicking on the dropdown list highlighted in this image.
+After this, return to the repo in your internet browser (at [github.com](http://github.com)). If you have left your branch settings alone this entire time, you should notice that the file you've been changing will have more recent change times, as highlighted here. If you don't notice this, first check to see if you are looking at the proper branch. Change the displayed branch by clicking on the dropdown list highlighted in this image.
