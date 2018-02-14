@@ -1,10 +1,10 @@
-When you are ready, you can send all of your local changes to the original repo on GitHub by doing what is called a sync.
+When you are ready, you can sync all of your local changes to the original repo on GitHub by doing what is called a Push origin.
 
 ![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/sync-btn.png)
 
-To sync your cloned repo to your original one, make sure you don't have any changes waiting to be committed. As you can see in this example, there are none listed.
+To do a push, make sure you don't have any changes waiting to be committed. As you can see in this example, there are none listed.
 
-Click the "Sync" button in the top-right and wait for the progress bar to completely fill from left to right.
+Click the "Push origin" button in the top-right and wait for the progress bar to completely fill from left to right. If the button instead says "Fetch origin," your work has already been pushed.
 
 ![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/change-branch-browser.png)
 
