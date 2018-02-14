@@ -2,7 +2,7 @@
 
 This guide covers most of the basic tasks one will need to do to successfully complete their GitHub project in their MSU Anthropology course.
 
-##Download a Text Editor
+## Download a Text Editor
 
 For PC: [Notepad++](https://notepad-plus-plus.org/download/v7.5.4.html)
 
