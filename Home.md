@@ -8,7 +8,7 @@ For PC: [Notepad++](https://notepad-plus-plus.org/download/v7.5.4.html)
 
 For Mac: [TextWrangler](https://itunes.apple.com/us/app/textwrangler/id404010395?mt=12)
 
-====
+----
 1. [[Forking a Repository|Forking a Repository]]
 1. [[Cloning a Repository|Cloning a Repository]]
 1. [[Making Changes Locally|Making Changes Locally]]
