@@ -2,7 +2,7 @@ To commit local changes to your cloned repo, save the files in the text editor a
 
 ![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/changes-tab.png)
 
-Make sure you have selected the correct repo on the left side of the window (you can see that I have several repos).
+Make sure you have selected the correct repo from the repo dropdown menu (you can see that I have several and picked one of them).
 
 Then, select the "Changes" tab at the top.
 
